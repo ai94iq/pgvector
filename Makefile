@@ -1,5 +1,5 @@
 EXTENSION = vector
-EXTVERSION = 0.8.7
+EXTVERSION = 0.9.0
 
 MODULE_big = vector
 DATA = $(wildcard sql/*--*--*.sql)
